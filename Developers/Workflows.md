@@ -73,6 +73,7 @@ Create the files, folders and resources that make up the nuget package
 - make_staging_module
 - make_staging_manifest
 - stage_external_help
+- update_changelog
 
 ## Package
 
@@ -85,6 +86,7 @@ Create a versioned release of the module and resources
 - Stage
 - bump_version
 - create_release_pr
+- create_release_notes
 
 ## Install
 
